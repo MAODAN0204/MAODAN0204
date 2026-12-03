@@ -1,4 +1,4 @@
-# Hi there, I'm Ken (MAODAN0204) 👋
+# Hi there, I'm C.C. (MAODAN0204) 👋
 
 **Enterprise IT & MIS Engineer | Systems Automation | Local AI & Home Lab Builder**
 
