@@ -1,6 +1,7 @@
 # Hi there, I'm C.C.  👋
 
-**Enterprise IT & MIS Engineer | Systems Automation | Local AI & Home Lab Builder**
+💻 Enterprise IT & MIS Engineer | Systems Automation | Local AI & Home Lab Builder
+> 企業資訊與 MIS 工程師 ｜ 系統維運自動化 ｜ 地端 AI 與 Home Lab 建置者
 
 我是一名專注於企業基礎架構、網路資安自動化與地端應用的系統工程師。平時除了維運企業級虛擬化叢集、ERP/HRM 流程與防火牆架構外，也熱衷於用 Python 解決日常工作痛點、建置低延遲雙機工作站環境，以及在本地端探索開源 AI 應用。
 
