@@ -20,7 +20,7 @@
 * **程式開發與自動化：** `Python` `C#` `Java` `PowerShell` `Bash` `HTML/CSS/Bootstrap`
 * **企業基礎架構與虛擬化：** `VMware ESXi / vCenter` `Windows Server` `Linux (RHEL / CentOS / Ubuntu)` `Active Directory` `TrueNAS SCALE (ZFS)`
 * **網路與資訊安全：** `FortiGate Firewall` `UniFi` `VLAN / VPN` `Syslog Threat Intelligence` `Veeam Backup` `EDR / Sysmon`
-* **本地 AI 與多媒體工程：** `Ollama` `ROCm` `Live2D / VSeeFace` `OBS Studio` `Opus / UDP Low-Latency Audio`
+* **本地 AI 與多媒體工程：** `Ollama` `ROCm` `Live2D / VSeeFace` `OBS Studio` 
 
 ---
 
