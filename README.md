@@ -36,8 +36,6 @@
 #### 2. 實用工具與數據追蹤 (Utilities & Data Tracking)
 * **硬體報價爬蟲與自動化部署儀表板 (`deploy_manager`)**  
   定時抓取台灣電腦零組件市場報價數據，結合自動化部署腳本更新靜態網頁儀表板，追蹤硬體價格波動趨勢。
-* **低延遲雙機音訊串流工具 (`AudioSender` & `AudioReceiver`)**  
-  基於 Python Opus 編碼與 UDP 協定的區域網路音訊傳輸方案，解決雙電腦工作站之間的無損低延遲音訊路由需求。
 
 #### 3. 本地 AI 與實驗性專案 (Local AI & Home Lab)
 * **Local AI VTuber Pipeline (`dafeiyu-ai-vtuber`)**  
